@@ -12,4 +12,4 @@ Available info:
 
 [Adding your works and programming CFRU-expansion, comparision to decomp hacking](https://github.com/Shiny-Miner/CFRU-expansion/wiki/Adding-your-works-and-programming-CFRU%E2%80%90expansion,-comparision-to-decomp-hacking-with-its-limits)
 
-[Tutorials!]()
+[Tutorials!](https://github.com/Shiny-Miner/CFRU-expansion/wiki/Tutorials!)
