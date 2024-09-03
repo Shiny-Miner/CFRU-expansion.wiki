@@ -1,2 +1,2 @@
 Contributing to this project involves not only coding part but also maintaining github, wiki, tutorials, discord, even helping people at discord. If you wanna contribute, you can do contribute in any of these ways mentioned above! We're open 24x7 at the TCMH discord server, ready to help.
-If you wanna Contribute with Code, please read [THIS]() 
+If you wanna Contribute with Code, please read [THIS](https://github.com/Shiny-Miner/CFRU-expansion/wiki/Adding-your-works-and-programming-CFRU%E2%80%90expansion,-comparision-to-decomp-hacking-with-its-limits) 
