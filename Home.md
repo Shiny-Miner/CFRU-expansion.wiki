@@ -6,7 +6,7 @@ Available info:
 
 [How can i contribute?](https://github.com/Shiny-Miner/CFRU-expansion/wiki/How-can-i-contribute%3F)
 
-[Recommended Tools and additions]()
+[Recommended Tools and additions](https://github.com/Shiny-Miner/CFRU-expansion/wiki/Recommended-tools-and-additions)
 
 [Team and Code Credits]()
 
