@@ -1,6 +1,7 @@
 Welcome to the CFRU-expansion wiki!
 
 Available info:
+
 [What is CFRU expansion?](https://github.com/Shiny-Miner/CFRU-expansion/wiki/What's-CFRU-expansion!)
 
 [How can i contribute?]()
