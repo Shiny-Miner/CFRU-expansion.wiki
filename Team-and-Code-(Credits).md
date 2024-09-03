@@ -8,4 +8,4 @@ The Alest, Matteo, o.f.s
 
 ## Special Thanks (Code taken):
 
-Greenphx, Acimut, Blurose, duck_caper/assassainsgreed, 
+Greenphx, Acimut, Blurose, duck_caper/assassainsgreed, GOLD, 
