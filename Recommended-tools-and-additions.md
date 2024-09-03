@@ -4,4 +4,4 @@ DPE-gen 9 and also things like dynamic surf overworlds expansion,My mapping romb
 
 Recommended tools:
 
-Hex maniac Advance, Advanced Map , XSE, Advanced series and Advanced Offset (and maybe sappy idk).
+Hex maniac Advance, Advanced Map , XSE, Advanced series, HxD, unlz, nlz, OWM and Advanced Offset (and maybe sappy idk).
