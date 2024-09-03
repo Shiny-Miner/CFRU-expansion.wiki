@@ -1,6 +1,6 @@
 # Current Tutorials Index:
 
-| First Header  | Second Header |
+| Tutorial  | Creator |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| [Editing in game trade with CFRU]() | Greenphx  |
 | Content Cell  | Content Cell  |
