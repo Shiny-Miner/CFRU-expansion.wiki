@@ -4,7 +4,7 @@ Available info:
 
 [What is CFRU expansion?](https://github.com/Shiny-Miner/CFRU-expansion/wiki/What's-CFRU-expansion!)
 
-[How can i contribute?]()
+[How can i contribute?](https://github.com/Shiny-Miner/CFRU-expansion/wiki/How-can-i-contribute%3F)
 
 [Recommended Tools and additions]()
 
