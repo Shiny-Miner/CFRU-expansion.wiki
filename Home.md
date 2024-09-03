@@ -1,6 +1,6 @@
-Welcome to the CFRU-expansion wiki!
+# Welcome to the CFRU-expansion wiki!
 
-Available info:
+## Available info:
 
 [What is CFRU expansion?](https://github.com/Shiny-Miner/CFRU-expansion/wiki/What's-CFRU-expansion!)
 
@@ -8,7 +8,7 @@ Available info:
 
 [Recommended Tools and additions](https://github.com/Shiny-Miner/CFRU-expansion/wiki/Recommended-tools-and-additions)
 
-[Team and Code Credits]()
+[Team and Code Credits](https://github.com/Shiny-Miner/CFRU-expansion/wiki/Team-and-Code-(Credits))
 
 [Adding your works and programming CFRU-expansion, comparision to decomp hacking](https://github.com/Shiny-Miner/CFRU-expansion/wiki/Adding-your-works-and-programming-CFRU%E2%80%90expansion,-comparision-to-decomp-hacking-with-its-limits)
 
