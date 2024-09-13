@@ -14,4 +14,5 @@
 
 [Tutorials!](https://github.com/Shiny-Miner/CFRU-expansion/wiki/Tutorials!)
 
+[How to build the repo] (https://github.com/Skeli789/Complete-Fire-Red-Upgrade/wiki/Windows-Installation-Instructions)
 [Discord](https://discord.com/invite/7SDGUw5DFj)
