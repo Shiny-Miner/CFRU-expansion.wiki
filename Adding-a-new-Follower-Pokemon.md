@@ -15,7 +15,7 @@ Now put this image into graphics/Follower_Mons folder, here's a look:
 
 ![image](https://github.com/user-attachments/assets/b0e3f8eb-4027-4532-9fb4-50c32c4e1aa6)
 
-### In include/follower_mon_sprites.h
+### 1. In include/follower_mon_sprites.h
 goto end of this file, here is a look:
 
 ![image](https://github.com/user-attachments/assets/878ab0b9-38e7-4832-bdb9-506ae8856b6d)
@@ -34,11 +34,22 @@ Here is how it looks now:
 
 ![image](https://github.com/user-attachments/assets/6d5ebabc-1dae-4f4e-8f3a-8aa3112f40ce)
 
-### In include/new/character_costumization.h
+### 2. In include/new/character_costumization.h
 goto end of this file, following the format there, we add ```extern const u8 gFollowerMonPic0008_WartortlePal[255];```
 Here i show so that i don't get questioned:
 
 ![image](https://github.com/user-attachments/assets/38e42a8f-a62e-46cd-a521-de73ebbd2956)
 
 
-### In
+### 3. In src/character_costumization.c
+Find for ```static const struct SpritePalette gObjectEventSpritePalettes12[]```
+Here is how this should look:
+
+![image](https://github.com/user-attachments/assets/e0be7979-4a80-497a-9ccc-9a6f477924e4)
+
+add an entry for your sprite here declaring it a unique palette id (Following the synatax of adding plus 1 is better)
+Following how is it going we declare it like this (before 0x11ff line) ```{gFollowerMonPic0007_SquirtlePal, 0x1207},```
+Here i show:
+
+![image](https://github.com/user-attachments/assets/31a6ed51-0f33-4b09-a499-e9e682684084)
+
