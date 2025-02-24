@@ -29,3 +29,16 @@ In ```palette declarations``` we declare our image palette by using
 ```extern const u16 [IMG name]Pal[];```
 In my case it becomes,
 ```extern const u8 gFollowerMonPic0008_WartortlePal[];```
+
+Here is how it looks now:
+
+![image](https://github.com/user-attachments/assets/6d5ebabc-1dae-4f4e-8f3a-8aa3112f40ce)
+
+### In include/new/character_costumization.h
+goto end of this file, following the format there, we add ```extern const u8 gFollowerMonPic0008_WartortlePal[255];```
+Here i show so that i don't get questioned:
+
+![image](https://github.com/user-attachments/assets/38e42a8f-a62e-46cd-a521-de73ebbd2956)
+
+
+### In
