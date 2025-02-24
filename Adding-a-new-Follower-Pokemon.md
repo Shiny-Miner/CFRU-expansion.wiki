@@ -48,8 +48,21 @@ Here is how this should look:
 ![image](https://github.com/user-attachments/assets/e0be7979-4a80-497a-9ccc-9a6f477924e4)
 
 add an entry for your sprite here declaring it a unique palette id (Following the synatax of adding plus 1 is better)
-Following how is it going we declare it like this (before 0x11ff line) ```{gFollowerMonPic0007_SquirtlePal, 0x1207},```
+Following how is it going we declare it like this (before 0x11ff line) ```{gFollowerMonPic0008_WartortlePal, 0x1207},```
 Here i show:
 
 ![image](https://github.com/user-attachments/assets/31a6ed51-0f33-4b09-a499-e9e682684084)
 
+In the same file we look for ```static NPCPtr sOverworldTable2[]```
+Here is how it looks:
+
+![image](https://github.com/user-attachments/assets/a12613eb-2f8c-4cc4-9728-ce799218bb16)
+
+Following the syntax going there we add this ```&gFollowerMonGfxTable0[7],```
+And here is now how it looks:
+
+![image](https://github.com/user-attachments/assets/3d619526-d474-4347-bbe3-46a2fa01bb83)
+
+#### NOTE: Don't forget to save these editings!
+
+### 4. In 
