@@ -65,4 +65,20 @@ And here is now how it looks:
 
 #### NOTE: Don't forget to save these editings!
 
-### 4. In 
+### 4. In src/tables/follower_mon_sprites.c
+At the start of the file you can see this:
+
+![image](https://github.com/user-attachments/assets/2a17019d-1fc2-4847-b949-41348a570bed)
+
+* Just follow the syntax there and add ```MON_OW_TEMPLATE_32x32_FRAMES(0008, Wartortle)``` to the 'add follower frames here'
+* Just below it in 'add follower graphics here' we follow the syntax and add ```    MON_OW_OBJECT_GRAPHICS(1207, Wartortle)```
+Here is a view how it looks now :
+
+![image](https://github.com/user-attachments/assets/7f5ba031-dfd8-4b9e-8acd-45be8caab518)
+
+* Now, just below it in 'link species with overworld sprites' we follow the syntax and add ```[SPECIES_WARTORTLE] = 0X0107,```
+Hit save and FINALLY we've added a new follower pokemon to the project!
+* Now use ```python scripts//clean.py ALL``` and then ```python scripts//make.py```
+* Get the added pokemon, switch it as the first pokemon, talk to Pallet town Fat Guy and see the magic
+* You can ask me for follower sprites upto gen8 (I have them converted for the CFRU expansion project)
+THANKS AND REGARDS!
