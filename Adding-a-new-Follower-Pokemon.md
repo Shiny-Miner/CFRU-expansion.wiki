@@ -15,3 +15,17 @@ Now put this image into graphics/Follower_Mons folder, here's a look:
 
 ![image](https://github.com/user-attachments/assets/b0e3f8eb-4027-4532-9fb4-50c32c4e1aa6)
 
+##### In include/follower_mon_sprites.h
+goto end of this file, here is a look:
+
+![image](https://github.com/user-attachments/assets/878ab0b9-38e7-4832-bdb9-506ae8856b6d)
+
+In ```image declarations``` we declare our image by using
+```extern const u8 [Img name]Tiles[];```
+In my case it becomes, 
+```extern const u8 gFollowerMonPic0008_WartortleTiles[];```
+
+In ```palette declarations``` we declare our image palette by using
+```extern const u16 [IMG name]Pal[];```
+In my case it becomes,
+```extern const u8 gFollowerMonPic0008_WartortlePal[];```
