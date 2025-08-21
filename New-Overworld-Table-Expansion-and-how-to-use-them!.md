@@ -28,7 +28,7 @@ I named it gEventObjectPic_Riley.png
 <img width="230" height="35" alt="image" src="https://github.com/user-attachments/assets/53926714-1e30-47c0-ab8c-31ee8bdb383d" />
 
 4. Paste the following in it:
-```#include "../defines.h"
+``#include "../defines.h"
 #include "../../include/constants/event_objects.h"
 
 #define EVENT_OBJ_PAL_TAG_NONE 0x1102
@@ -45,7 +45,8 @@ I named it gEventObjectPic_Riley.png
 #define gEventObjectImageAnimTable_Surfing ((const union AnimCmd* const*) 0x83A3584)
 #define gEventObjectImageAnimTable_FieldMove ((const union AnimCmd* const*) 0x83A3638)
 #define gEventObjectImageAnimTable_Fishing ((const union AnimCmd* const*) 0x83A3668)
-#define gEventObjectImageAnimTable_VsSeekerBike ((const union AnimCmd* const*) 0x83A3640)```
+#define gEventObjectImageAnimTable_VsSeekerBike ((const union AnimCmd* const*) 0x83A3640)
+``
 
 Now, for your overworld sprite, add the line extern const u8 [YOUR_FILE_NAME]Tiles[];
 Note that this image does not include some of the defines listed above. They are still required. 
@@ -166,4 +167,6 @@ Lemme show up now Example.
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/45db9a10-7e3b-4e29-9c88-56595889ceda" />
 
 
-Remember to edit only this Unknown for 
+Remember to edit only this Unknown for tables. If the value for Picture number is wrong then there will be undesired results like using overworlds from 1 table before.
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7596da0d-37a6-4f35-a135-9f63fdac99f1" />
