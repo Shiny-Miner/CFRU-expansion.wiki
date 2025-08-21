@@ -28,7 +28,8 @@ I named it gEventObjectPic_Riley.png
 <img width="230" height="35" alt="image" src="https://github.com/user-attachments/assets/53926714-1e30-47c0-ab8c-31ee8bdb383d" />
 
 4. Paste the following in it:
-``#include "../defines.h"
+```
+#include "../defines.h"
 #include "../../include/constants/event_objects.h"
 
 #define EVENT_OBJ_PAL_TAG_NONE 0x1102
@@ -46,14 +47,15 @@ I named it gEventObjectPic_Riley.png
 #define gEventObjectImageAnimTable_FieldMove ((const union AnimCmd* const*) 0x83A3638)
 #define gEventObjectImageAnimTable_Fishing ((const union AnimCmd* const*) 0x83A3668)
 #define gEventObjectImageAnimTable_VsSeekerBike ((const union AnimCmd* const*) 0x83A3640)
-``
+```
 
 Now, for your overworld sprite, add the line extern const u8 [YOUR_FILE_NAME]Tiles[];
 Note that this image does not include some of the defines listed above. They are still required. 
 <img width="476" height="79" alt="image" src="https://github.com/user-attachments/assets/7bcfd8e6-bdd6-44d4-9bdf-9b54cee5c257" />
 
 5. Add a table with the following structure to your file. Note that each entry in the table corresponds to a different frame Id. If you add more (or less) frames, change the amount of entries in the table. By default, this example can be used for standard Trainers.
-```static const struct SpriteFrameImage gEventObjectPicTable_[CUSTOM_SPRITE_NAME][] =
+```
+static const struct SpriteFrameImage gEventObjectPicTable_[CUSTOM_SPRITE_NAME][] =
 {
     overworld_frame([YOUR_FILE_NAME]Tiles, IMAGE_WIDTH / 4, IMAGE_HEIGHT / 4, 0),
     overworld_frame([YOUR_FILE_NAME]Tiles, IMAGE_WIDTH / 4, IMAGE_HEIGHT / 4, 1),
@@ -65,10 +67,12 @@ Note that this image does not include some of the defines listed above. They are
     overworld_frame([YOUR_FILE_NAME]Tiles, IMAGE_WIDTH / 4, IMAGE_HEIGHT / 4, 7),
     overworld_frame([YOUR_FILE_NAME]Tiles, IMAGE_WIDTH / 4, IMAGE_HEIGHT / 4, 8),
     overworld_frame([YOUR_FILE_NAME]Tiles, IMAGE_WIDTH / 4, IMAGE_HEIGHT / 4, 9),
-};```
+};
+```
 
 For my 16x32 Example, it will be:
-```const struct SpriteFrameImage gEventObjectPicTable_Riley[] =
+```
+const struct SpriteFrameImage gEventObjectPicTable_Riley[] =
 {
     overworld_frame(gEventObjectPic_RileyTiles, 2, 4, 0),
     overworld_frame(gEventObjectPic_RileyTiles, 2, 4, 1),
@@ -80,7 +84,8 @@ For my 16x32 Example, it will be:
     overworld_frame(gEventObjectPic_RileyTiles, 2, 4, 7),
     overworld_frame(gEventObjectPic_RileyTiles, 2, 4, 8),
     overworld_frame(gEventObjectPic_RileyTiles, 2, 4, 9),
-};```
+};
+```
 Remember, 2 is for 16 size while 4 is for 32 size.
 
 Overall look:
@@ -89,7 +94,8 @@ Overall look:
 
 
 6. Add a table with the following structure to the file:
-```const struct EventObjectGraphicsInfo gEventObjectGraphicsInfo_[CUSTOM_SPRITE_NAME] =
+```
+const struct EventObjectGraphicsInfo gEventObjectGraphicsInfo_[CUSTOM_SPRITE_NAME] =
 {
     .tileTag = 0xFFFF,
     .paletteTag1 = 0x[OW_SPRITE_PALETTE_NUMBER],
@@ -107,14 +113,16 @@ Overall look:
     .anims = gEventObjectImageAnimTableStandard,
     .images = gEventObjectPicTable[CUSTOM_SPRITE_NAME],
     .affineAnims = gDummySpriteAffineAnimTable,
-};```
+};
+```
 So for my 16x32 Riley it becomes:
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f60fbb76-0b5a-45a1-b4c6-88bafecb7667" />
 
 
 Here is a better look at mine:
-```const struct EventObjectGraphicsInfo gEventObjectGraphicsInfo_Riley =
+```
+const struct EventObjectGraphicsInfo gEventObjectGraphicsInfo_Riley =
 {
     .tileTag = 0xFFFF,
     .paletteTag1 = 0x2100,
@@ -132,16 +140,19 @@ Here is a better look at mine:
     .anims = gEventObjectImageAnimTable_Standard,
     .images = gEventObjectPicTable_Riley,
     .affineAnims = gDummySpriteAffineAnimTable,
-};```
+};
+```
 Remember, Palette tag 1 is important and will be based on the palette we assign in character_costumization.c in later steps.
 
 7. Now let's Open character_costumization.c in Visual Studio Code (I'm doing that in notepad ++)
 Find `sOverworldTable6` and just before #endif add this:
-```extern const struct EventObjectGraphicsInfo gEventObjectGraphicsInfo_[CUSTOM_SPRITE_NAME];
+```
+extern const struct EventObjectGraphicsInfo gEventObjectGraphicsInfo_[CUSTOM_SPRITE_NAME];
 static NPCPtr sOverworldTable7[] =
 {
 	&gEventObjectGraphicsInfo_[CUSTOM_SPRITE_NAME],
-};``` 
+};
+``` 
 
 You also need to add gOverworldTable7 to gOverworldTableSwitcher like this:
 
@@ -149,12 +160,16 @@ You also need to add gOverworldTable7 to gOverworldTableSwitcher like this:
 
 
 8. Now we come to the Palette assignment, Just below gObjectEventSpritePalettes20, Paste this
-```extern const u16 gEventObjectPic_[CUSTOM_SPRITE_NAME]Pal[];
+```
+extern const u16 gEventObjectPic_[CUSTOM_SPRITE_NAME]Pal[];
 	const struct SpritePalette gObjectEventSpritePalettes21[] = {
 		{gEventObjectPic_[CUSTOM_SPRITE_NAME]Pal, 0x2100},
-	};```
+	};
+```
 Also in gObjectEventSpritePalettesSwitcher add
-```		[0x21] = gObjectEventSpritePalettes21,```
+```
+		[0x21] = gObjectEventSpritePalettes21,
+```
 
 Just so as it becomes like this for me:
 
